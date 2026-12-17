@@ -1,136 +1,41 @@
-<!-- ========================================================= -->
-<!--                 JUAN RIBEIRO | JUAN_OS                   -->
-<!-- ========================================================= -->
-
 <div align="center">
 
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=160&color=0:0D1117,50:161B22,100:00E5FF&section=header&text=JUAN%20RIBEIRO&fontSize=40&fontColor=00E5FF&fontAlignY=38&desc=Software%20Engineering%20Student%20%E2%80%A2%20Data&descAlignY=62&descSize=15&animation=fadeIn"/>
+  # Juan Silva Ribeiro
+  **Engenharia de Software · FIAP**
+
+  Dados, automação e sistemas que conversam com o mundo físico.
+
+  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/juan-sribeiro)
+  [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/juansilvarb16)
+  [![E-mail](https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Juansilvarb16@gmail.com)
 
 </div>
 
-<div align="center">
+## Oii, eu sou o Juan! 👋
 
-  <img src="https://komarev.com/ghpvc/?username=juansilvarb16&label=Profile%20Views&color=00E5FF&style=flat-square" alt="Profile Views"/>
+Estudante de Engenharia de Software na FIAP 📚
 
-  <img src="https://img.shields.io/github/followers/juansilvarb16?label=Followers&style=flat-square&color=161B22&labelColor=00E5FF" alt="Followers"/>
+Me interessei pela área de dados ao perceber que, por trás de cada número, existe uma história e uma decisão esperando para ser tomada. Entender o que os dados dizem e transformar isso em algo útil é o que me motiva a estudar.
 
-</div>
+Além do trabalho e dos estudos, valorizo os momentos simples com quem amo e as experiências que me fazem crescer. Sou curioso, organizado e acredito que aprender um pouco todos os dias, com prática de verdade, é o caminho para construir uma carreira sólida em tecnologia.
 
-<br>
+Estou em busca de uma oportunidade de estágio em Dados & Analytics para seguir aprendendo, ganhar experiência prática e contribuir com projetos reais.
 
-## Sobre mim
+## 🛠️ Tecnologias e Ferramentas que tenho conhecimento
 
-Estudante de Engenharia de Software na FIAP, com foco em Dados, Análise de Dados e Automação.
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
 
-Direciono meus estudos em Python, SQL, Excel e Power BI, e venho desenvolvendo conhecimentos em bancos de dados e bibliotecas de análise como Pandas. Aplico esse aprendizado em projetos práticos, unindo isso à experiência profissional com processos, informações e controle de dados no dia a dia de trabalho.
+## 💬 Vamos conversar?
 
----
-
-## Current Status
-
-<div align="center">
-
-|     |     |
-| :--- | :--- |
-| **Education** | FIAP • Engenharia de Software |
-| **Focus** | Data • Analytics • Automation |
-| **Core** | Python • SQL • Excel |
-| **Developing** | Power BI • Pandas • Databases |
-| **Location** | São Paulo, Brasil |
-
-</div>
-
----
-
-## Tech Stack
-
-**Data & Analytics**
-
-<img src="https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=3776AB"/>
-
-<img src="https://img.shields.io/badge/SQL-0D1117?style=for-the-badge&logo=mysql&logoColor=4479A1"/>
-
-<img src="https://img.shields.io/badge/Excel-0D1117?style=for-the-badge&logo=microsoftexcel&logoColor=217346"/>
-
-<img src="https://img.shields.io/badge/Power_BI-0D1117?style=for-the-badge&logo=powerbi&logoColor=F2C811"/>
-
-<img src="https://img.shields.io/badge/Pandas-0D1117?style=for-the-badge&logo=pandas&logoColor=150458"/>
-
-**Databases**
-
-<img src="https://img.shields.io/badge/SQLite-0D1117?style=for-the-badge&logo=sqlite&logoColor=003B57"/>
-
-<img src="https://img.shields.io/badge/Relational_Databases-0D1117?style=for-the-badge&logo=databricks&logoColor=00E5FF"/>
-
-<img src="https://img.shields.io/badge/DBeaver-0D1117?style=for-the-badge&logo=dbeaver&logoColor=372923"/>
-
-**Development & Tools**
-
-<img src="https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=F05032"/>
-
-<img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=FFFFFF"/>
-
-<img src="https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E"/>
-
-<img src="https://img.shields.io/badge/HTML5-0D1117?style=for-the-badge&logo=html5&logoColor=E34F26"/>
-
-<img src="https://img.shields.io/badge/CSS3-0D1117?style=for-the-badge&logo=css3&logoColor=1572B6"/>
-
----
-
-## Featured Project
-
-### Ocean Sentinel — GS2026
-
-Protótipo acadêmico desenvolvido em equipe para o Global Solution 2026 da FIAP, voltado ao monitoramento de risco de acúmulo de resíduos marinhos.
-
-A solução combina modelagem matemática e processamento em Python para calcular e classificar um Índice de Risco de Acúmulo (IRA), com uma simulação de Edge Computing (ESP32/Wokwi) representando a coleta de dados por boias.
-
-**Minha contribuição:** lógica em Python, cálculo e classificação do IRA, e a simulação de Edge Computing/IoT.
-
-**Tecnologias:** `Python` `C++` `ESP32` `Wokwi`
-
-<a href="https://github.com/juansilvarb16/Ocean-Sentinel-GS2026">
-
-<img src="https://img.shields.io/badge/View_Project-00E5FF?style=for-the-badge&logo=github&logoColor=0D1117"/>
-
-</a>
-
----
-
-
----
-
-## Connect
-
-<div align="center">
-
-<a href="https://github.com/juansilvarb16">
-
-<img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=FFFFFF"/>
-
-</a>
-
-<a href="https://www.linkedin.com/in/juan-sribeiro/">
-
-<img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2"/>
-
-</a>
-
-</div>
-
-<br>
-
-<div align="center">
-
-<sub>Engenharia de Software • Dados • Automação</sub>
-
-<br><br>
-
-<img src="https://raw.githubusercontent.com/juansilvarb16/juansilvarb16/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" width="100%"/>
-
-<br>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:00E5FF,50:161B22,100:0D1117&section=footer"/>
-
-</div>
+- 💼 LinkedIn: [juan-sribeiro](https://www.linkedin.com/in/juan-sribeiro)
+- 📧 E-mail: [Juansilvarb16@gmail.com](mailto:Juansilvarb16@gmail.com)
+- 🐙 GitHub: [@juansilvarb16](https://github.com/juansilvarb16)
