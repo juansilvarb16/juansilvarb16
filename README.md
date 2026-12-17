@@ -15,11 +15,11 @@
 
 Estudante de Engenharia de Software na FIAP 📚
 
-Me interessei pela área de dados ao perceber que, por trás de cada número, existe uma história e uma decisão esperando para ser tomada. Entender o que os dados dizem e transformar isso em algo útil é o que me motiva a estudar.
+Me interessei pela área de tecnologia ao perceber a imensidão que ela representa: a possibilidade de olhar para algo, entender o que há por trás do que vemos e compreender que vai muito além é fascinante.
 
-Além do trabalho e dos estudos, valorizo os momentos simples com quem amo e as experiências que me fazem crescer. Sou curioso, organizado e acredito que aprender um pouco todos os dias, com prática de verdade, é o caminho para construir uma carreira sólida em tecnologia.
+Além do trabalho e dos estudos, valorizo os momentos simples com quem amo e as experiências que me fazem crescer. Sou curioso, criativo e acredito que a tecnologia tem um grande poder de transformar o mundo de formas incríveis. Estou sempre buscando aprender mais,me aperfeiçoar e transformar ideias em realidade.
 
-Estou em busca de uma oportunidade de estágio em Dados & Analytics para seguir aprendendo, ganhar experiência prática e contribuir com projetos reais.
+Estou em busca de uma oportunidade de estágio em Dados & Analytics para seguir aprendendo, ganhar experiência prática e contribuir com projetos.
 
 ## 🛠️ Tecnologias e Ferramentas que tenho conhecimento
 
